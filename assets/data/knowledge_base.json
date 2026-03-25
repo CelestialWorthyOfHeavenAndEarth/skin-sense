@@ -1,0 +1,157 @@
+[
+  {
+    "id": "lesion_akiec",
+    "tags": ["akiec", "actinic keratosis", "pre-cancer", "lesion", "sun damage", "rough patch"],
+    "text": "Actinic Keratosis (akiec) is a pre-cancerous rough, scaly patch on the skin caused by years of sun exposure. It is not yet skin cancer, but approximately 5-10% of cases can progress to squamous cell carcinoma if left untreated. It commonly appears on sun-exposed areas like the face, scalp, ears, neck, and hands. It feels rough or sandpaper-like and may be red, pink, or brown. Treatment options include cryotherapy, topical creams, or photodynamic therapy. A dermatologist should evaluate any rough, scaly patch that does not heal."
+  },
+  {
+    "id": "lesion_bcc",
+    "tags": ["bcc", "basal cell carcinoma", "skin cancer", "malignant", "lesion", "common cancer"],
+    "text": "Basal Cell Carcinoma (bcc) is the most common form of skin cancer, accounting for about 80% of all skin cancers. It arises from basal cells in the deepest layer of the epidermis. It rarely spreads to other parts of the body but can cause significant local tissue damage if untreated. It often appears as a pearly or waxy bump, a flat flesh-colored lesion, or a bleeding sore that heals and returns. It is most common on sun-exposed areas like the head and neck. Treatment includes surgical excision, Mohs surgery, or topical treatments. Early detection and treatment leads to excellent outcomes."
+  },
+  {
+    "id": "lesion_bkl",
+    "tags": ["bkl", "benign keratosis", "seborrheic keratosis", "harmless", "lesion", "skin growth"],
+    "text": "Benign Keratosis (bkl), also known as seborrheic keratosis, is a very common non-cancerous skin growth. It appears as a waxy, stuck-on looking lesion that can be tan, brown, or black. It is completely harmless and does not require treatment unless it becomes irritating, bleeds from rubbing, or is cosmetically concerning. It tends to appear in middle age and increases in number with age. They can look alarming due to their dark color and irregular surface but are benign. No treatment is needed, but a dermatologist can remove them if desired."
+  },
+  {
+    "id": "lesion_df",
+    "tags": ["df", "dermatofibroma", "benign", "nodule", "lesion", "skin bump"],
+    "text": "Dermatofibroma (df) is a common benign skin nodule that typically appears as a small, firm, raised bump. It is most frequently found on the lower legs but can occur anywhere. It is usually tan, brown, or pink and may dimple inward when pinched. It is completely harmless and does not require treatment. The exact cause is unknown but may be related to minor skin trauma like insect bites or ingrown hairs. It is more common in women than men. Removal is optional and usually done for cosmetic reasons or if it becomes bothersome."
+  },
+  {
+    "id": "lesion_mel",
+    "tags": ["mel", "melanoma", "dangerous", "cancer", "malignant", "lesion", "deadly", "spreading"],
+    "text": "Melanoma (mel) is the most dangerous form of skin cancer. It develops from pigment-producing melanocyte cells and can spread rapidly to lymph nodes and other organs if not caught early. The five-year survival rate exceeds 98% at Stage I but falls below 25% at Stage IV, making early detection absolutely critical. Melanoma often appears as a mole that changes in size, shape, or color. Use the ABCD rule: Asymmetry, Border irregularity, Color variation, Diameter greater than 6mm. If melanoma is suspected, please consult a dermatologist immediately without delay. Do not monitor and wait."
+  },
+  {
+    "id": "lesion_nv",
+    "tags": ["nv", "nevus", "mole", "benign", "lesion", "common mole", "melanocytic"],
+    "text": "Melanocytic Nevus (nv), commonly known as a mole, is a benign growth formed by a cluster of pigmented melanocyte cells. The vast majority of moles are completely harmless. Most people have between 10 and 40 moles. Moles are usually brown, round or oval, and have a smooth border. They can appear anywhere on the body. It is important to monitor moles for changes using the ABCD rule — Asymmetry, Border, Color, Diameter. A mole that changes rapidly, bleeds, or looks different from others (ugly duckling sign) should be evaluated by a dermatologist promptly."
+  },
+  {
+    "id": "lesion_vasc",
+    "tags": ["vasc", "vascular lesion", "blood vessel", "benign", "angioma", "lesion"],
+    "text": "Vascular Lesion (vasc) refers to benign growths of blood vessels in or near the skin. Examples include cherry angiomas, spider angiomas, and pyogenic granulomas. They are not cancerous and pose no health risk. Cherry angiomas appear as small, bright red or purple spots and are extremely common in adults over 30. Spider angiomas have a central red spot with radiating vessels. They do not require treatment unless they bleed or are cosmetically concerning. Treatment options include laser therapy or electrosurgery."
+  },
+  {
+    "id": "acne_clear",
+    "tags": ["clear", "no acne", "acne", "clear skin", "skincare", "routine"],
+    "text": "Clear skin with no active acne detected. To maintain clear skin, follow a consistent skincare routine: cleanse twice daily with a gentle non-comedogenic cleanser, moisturise with an oil-free moisturiser, and apply SPF 30+ sunscreen every morning. Avoid touching your face frequently, change pillowcases regularly, and stay hydrated. If you have had acne in the past, continue any prescribed maintenance treatments. Eat a balanced diet and manage stress, as both can affect skin health."
+  },
+  {
+    "id": "acne_mild",
+    "tags": ["mild", "acne", "pimples", "blackheads", "whiteheads", "treatment", "benzoyl peroxide"],
+    "text": "Mild acne involves a few whiteheads, blackheads, or small pimples (papules and pustules). Over-the-counter treatments are usually effective for mild acne. Look for products containing benzoyl peroxide (kills acne-causing bacteria), salicylic acid (unclogs pores), or adapalene 0.1% gel (a retinoid available OTC). Apply consistently for at least 8-12 weeks before judging effectiveness. Avoid squeezing or popping pimples as this can cause scarring and spread bacteria. Use non-comedogenic skincare and makeup products."
+  },
+  {
+    "id": "acne_moderate",
+    "tags": ["moderate", "acne", "breakouts", "dermatologist", "prescription", "papules", "pustules"],
+    "text": "Moderate acne involves more widespread breakouts with multiple papules and pustules across the face. Over-the-counter treatments may not be sufficient for moderate acne. A dermatologist can prescribe topical retinoids (tretinoin, adapalene), topical or oral antibiotics, or combination therapies. Azelaic acid is another effective prescription option. Treatment typically takes 2-3 months to show significant improvement. Do not stop treatment early even if skin improves. Moderate acne can cause post-inflammatory hyperpigmentation and scarring if not properly treated."
+  },
+  {
+    "id": "acne_severe",
+    "tags": ["severe", "acne", "nodular", "cystic", "isotretinoin", "scarring", "dermatologist urgent"],
+    "text": "Severe acne involves deep, painful nodules or cysts that extend into deeper skin layers and can cause significant permanent scarring. Medical treatment is essential and urgent. Please consult a dermatologist promptly. Treatment options include oral antibiotics, hormonal therapy for women, or isotretinoin (Accutane) — the most effective treatment for severe acne with a high cure rate. Isotretinoin requires close medical supervision due to its side effects. Avoid squeezing or picking cysts as this dramatically increases scarring risk. Intralesional corticosteroid injections can rapidly reduce painful cysts."
+  },
+  {
+    "id": "fitzpatrick_type1",
+    "tags": ["type i", "type 1", "fitzpatrick", "very fair", "pale", "skin tone", "burns", "red hair"],
+    "text": "Fitzpatrick Type I describes very fair skin that always burns and never tans. People with Type I skin typically have pale white skin, light or red hair, and blue or green eyes. This skin type has very high UV sensitivity and the highest risk for sunburn and long-term UV damage including skin cancer. Daily use of SPF 50+ broad-spectrum sunscreen is essential. Reapply every 2 hours when outdoors. Seek shade between 10am and 4pm. Wear protective clothing and a wide-brimmed hat. Annual dermatologist skin checks are strongly recommended. Avoid tanning beds entirely."
+  },
+  {
+    "id": "fitzpatrick_type2",
+    "tags": ["type ii", "type 2", "fitzpatrick", "fair", "light skin", "blonde", "burns easily"],
+    "text": "Fitzpatrick Type II describes fair skin that usually burns and tans minimally. People with Type II skin typically have fair to beige skin, blonde or light brown hair, and blue, green, or hazel eyes. UV sensitivity is high. Daily SPF 30-50 broad-spectrum sunscreen is essential. Reapply every 2 hours outdoors. People with Type II skin have elevated risk for sunburn, premature aging, and skin cancer with cumulative sun exposure. Regular skin self-exams monthly and professional dermatologist checks annually are recommended."
+  },
+  {
+    "id": "fitzpatrick_type3",
+    "tags": ["type iii", "type 3", "fitzpatrick", "medium", "olive", "sometimes burns", "tans gradually"],
+    "text": "Fitzpatrick Type III describes medium skin that sometimes burns and tans gradually. People with Type III skin have a beige to light brown complexion. UV sensitivity is moderate. Daily SPF 30 sunscreen is recommended even though tanning is possible. UV damage accumulates over time and can cause premature aging and increase skin cancer risk. Monthly skin self-exams are recommended. See a dermatologist if you notice any new or changing moles or spots. Sun protection remains important even for moderate skin tones."
+  },
+  {
+    "id": "fitzpatrick_type4",
+    "tags": ["type iv", "type 4", "fitzpatrick", "olive", "light brown", "rarely burns", "tans easily"],
+    "text": "Fitzpatrick Type IV describes olive to light brown skin that rarely burns and tans easily. People with Type IV skin have moderate natural UV protection. Daily SPF 15-30 is still recommended as UV damage occurs even without visible burning. Post-inflammatory hyperpigmentation (dark spots after skin injury or acne) is more common and more pronounced in Type IV skin. Vitamin C serums and niacinamide can help manage hyperpigmentation. Monitor any moles or spots for changes and see a dermatologist if concerned."
+  },
+  {
+    "id": "fitzpatrick_type5",
+    "tags": ["type v", "type 5", "fitzpatrick", "brown", "darker skin", "very rarely burns", "acral melanoma"],
+    "text": "Fitzpatrick Type V describes medium to dark brown skin that very rarely burns. Natural UV protection is relatively high, but skin cancer can still occur and is often diagnosed at a later stage in darker skin tones. Importantly, melanoma in Type V skin frequently presents as acral lentiginous melanoma — appearing on the palms, soles of feet, and under fingernails or toenails rather than sun-exposed areas. These locations are often overlooked during self-exams. Always check your palms, soles, and nails regularly. Post-inflammatory hyperpigmentation is very common. SPF 15-30 is still recommended."
+  },
+  {
+    "id": "fitzpatrick_type6",
+    "tags": ["type vi", "type 6", "fitzpatrick", "dark", "black", "never burns", "late diagnosis", "subungual"],
+    "text": "Fitzpatrick Type VI describes dark brown to black skin that never burns. While the risk of UV-induced skin cancer is lower, it is not zero, and skin cancer is often detected at a more advanced stage in people with Type VI skin due to reduced clinical suspicion among both patients and healthcare providers. Acral lentiginous melanoma under nails (subungual melanoma) and on palms and soles is the most common melanoma subtype in darker skin tones. Bob Marley famously died from subungual melanoma. Regular full-body skin checks with a dermatologist are important. Any unusual dark streak under a nail should be evaluated."
+  },
+  {
+    "id": "abcd_rule",
+    "tags": ["abcd", "rule", "mole check", "melanoma detection", "asymmetry", "border", "color", "diameter"],
+    "text": "The ABCD rule is a simple guide to help identify potentially concerning moles or lesions. A — Asymmetry: one half does not match the other. B — Border: edges are irregular, ragged, notched, or blurred. C — Color: the color is not uniform — shades of brown, black, red, white, or blue. D — Diameter: the spot is larger than 6mm (about the size of a pencil eraser), although melanomas can be smaller. Some guidelines add E — Evolving: any change in size, shape, color, or new symptom like bleeding or itching. If a mole meets any of these criteria, consult a dermatologist promptly."
+  },
+  {
+    "id": "when_to_see_dermatologist",
+    "tags": ["dermatologist", "when to see", "red flags", "concerning", "appointment", "urgent"],
+    "text": "You should see a dermatologist promptly if you notice: a mole or spot that changes rapidly in size, shape, or color; a sore that does not heal within 4 weeks; a spot that bleeds, oozes, or crusts repeatedly; a mole that looks different from all your other moles (ugly duckling sign); any dark streak under a fingernail or toenail; a new growth that appears pearly, waxy, or translucent; or any skin change that concerns you. For acne, see a dermatologist if over-the-counter treatments have not worked after 3 months, if acne is painful or cystic, or if it is causing scarring or significant emotional distress."
+  },
+  {
+    "id": "self_exam",
+    "tags": ["self exam", "skin check", "how to check", "monthly", "mirror", "moles"],
+    "text": "Performing a monthly skin self-examination can help detect skin cancer early when it is most treatable. Stand in a well-lit room with a full-length mirror. Examine your entire body including your scalp (use a comb and hand mirror), between your toes, the soles of your feet, and your nails. Use a hand mirror to check your back, buttocks, and the back of your legs. Look for any new spots, moles that have changed, or anything that looks unusual. Take photos of moles to track changes over time. The best time to do a self-exam is after a shower or bath."
+  },
+  {
+    "id": "sunscreen_guide",
+    "tags": ["sunscreen", "spf", "sun protection", "uv", "broad spectrum", "reapply"],
+    "text": "Sunscreen is one of the most effective ways to prevent skin cancer and premature aging. Choose a broad-spectrum sunscreen that protects against both UVA and UVB rays. SPF 30 blocks about 97% of UVB rays; SPF 50 blocks about 98%. Apply generously — most people apply too little, which reduces effectiveness. Apply 15-30 minutes before sun exposure. Reapply every 2 hours when outdoors, and immediately after swimming or sweating. Use at least SPF 30 daily even on cloudy days as UV rays penetrate clouds. Sunscreen should be used in addition to other sun protection measures like hats, sunglasses, and protective clothing."
+  },
+  {
+    "id": "dermoscopy",
+    "tags": ["dermoscopy", "what is", "dermatoscope", "skin examination", "tool"],
+    "text": "Dermoscopy is a non-invasive skin examination technique that uses a handheld instrument called a dermatoscope to examine skin lesions in detail. It uses polarised light and magnification (typically 10x) to visualise structures below the skin surface that are not visible to the naked eye. Dermoscopy significantly improves the accuracy of melanoma diagnosis compared to visual inspection alone. The SkinSense lesion model was trained on dermoscopy images from the HAM10000 dataset. For best results with the lesion scanner, use a clear, close-up photo of an existing skin lesion rather than normal skin."
+  },
+  {
+    "id": "skin_cancer_stats",
+    "tags": ["statistics", "skin cancer", "melanoma", "prevalence", "common", "deaths"],
+    "text": "Skin cancer is the most common cancer worldwide. Melanoma, while accounting for only about 1% of skin cancers, causes the majority of skin cancer deaths. Over 57,000 people die from melanoma annually in the United States alone. The five-year survival rate for Stage I melanoma exceeds 98% but falls below 25% for Stage IV, underscoring the critical importance of early detection. In India, there is approximately one dermatologist per 100,000 people — far below WHO recommendations — making AI-assisted monitoring tools particularly relevant."
+  },
+  {
+    "id": "hyperpigmentation",
+    "tags": ["hyperpigmentation", "dark spots", "post inflammatory", "uneven skin tone", "pigmentation"],
+    "text": "Post-inflammatory hyperpigmentation (PIH) is darkening of the skin that occurs after inflammation or injury, such as acne, cuts, or rashes. It is more common and more pronounced in medium to darker skin tones (Fitzpatrick Types III-VI). PIH is not harmful but can be distressing. It typically fades over time (months to years) without treatment. Treatments that can help include topical vitamin C, niacinamide, kojic acid, azelaic acid, and retinoids. Sun protection is critical as UV exposure worsens hyperpigmentation. A dermatologist can recommend prescription-strength treatments for stubborn PIH."
+  },
+  {
+    "id": "acne_causes",
+    "tags": ["acne", "causes", "why", "hormones", "bacteria", "sebum", "pores", "diet"],
+    "text": "Acne occurs when hair follicles become plugged with oil and dead skin cells. The main factors are excess sebum production (often hormonal), the bacteria Cutibacterium acnes, clogged pores, and inflammation. Hormonal changes during puberty, menstruation, pregnancy, and stress can trigger or worsen acne. Diet may play a role — high glycaemic index foods and dairy have been associated with acne in some studies, though evidence is mixed. Acne is not caused by poor hygiene or dirty skin. Overwashing can actually irritate skin and worsen breakouts. Genetics also plays a significant role in acne susceptibility."
+  },
+  {
+    "id": "acne_scarring",
+    "tags": ["acne", "scarring", "scars", "prevention", "ice pick", "rolling", "boxcar"],
+    "text": "Acne scarring occurs when the skin does not heal properly after inflamed acne lesions. There are different types: ice pick scars (deep narrow pits), boxcar scars (broad depressions with sharp edges), rolling scars (broad depressions with sloping edges), and raised hypertrophic scars. The best way to prevent scarring is to treat acne early and aggressively, avoid picking or squeezing lesions, and use sunscreen consistently. Existing scars can be treated with procedures like microneedling, chemical peels, laser resurfacing, or dermal fillers — all requiring a dermatologist. Topical retinoids can help with mild scarring over time."
+  },
+  {
+    "id": "skinsense_disclaimer",
+    "tags": ["disclaimer", "not medical", "AI", "accuracy", "limitations", "about"],
+    "text": "SkinSense is an AI-powered monitoring and awareness tool, not a medical diagnostic device. The app uses machine learning models trained on research datasets and may not accurately classify all skin conditions in real-world settings. The lesion model was trained on dermoscopy images and is not designed for normal skin or casual photographs. Results should never be used as a substitute for professional medical advice. Always consult a qualified dermatologist for evaluation of any skin concern. The AI Health Assistant provides general information only and cannot diagnose conditions or prescribe treatments."
+  },
+  {
+    "id": "skinsense_models",
+    "tags": ["skinsense", "models", "accuracy", "how it works", "MobileNetV2", "tflite", "offline"],
+    "text": "SkinSense uses three on-device MobileNetV2 deep learning models running via TensorFlow Lite. All inference happens locally on your device — no images are uploaded or shared. The lesion classifier was trained on the HAM10000 dataset (10,015 dermoscopy images, 7 classes). The acne severity grader was trained on the ACNE04 dataset (4 severity grades). The Fitzpatrick skin tone classifier was trained on the Fitzpatrick17k dataset (6 skin types). All models run at under 500ms per inference on mid-range Android hardware. Models use MobileNetV2 architecture with ImageNet pretrained weights and two-phase transfer learning."
+  },
+  {
+    "id": "uv_index",
+    "tags": ["uv index", "sun", "UV", "outdoor", "protection", "exposure"],
+    "text": "The UV index measures the strength of ultraviolet radiation from the sun. UV index 1-2: Low — minimal protection needed. UV index 3-5: Moderate — wear sunscreen SPF 30+, hat, and sunglasses. UV index 6-7: High — reduce time in midday sun, use SPF 30-50. UV index 8-10: Very High — avoid midday sun, use SPF 50+. UV index 11+: Extreme — avoid all unprotected sun exposure. UV radiation is strongest between 10am and 4pm, at high altitudes, near reflective surfaces like snow and water, and closer to the equator. Cloudy days can still have high UV levels. Check your local UV index daily."
+  },
+  {
+    "id": "mole_monitoring",
+    "tags": ["mole", "monitoring", "track", "change", "photograph", "follow up"],
+    "text": "Regular monitoring of existing moles is important for early melanoma detection. Photograph your moles in consistent lighting and from the same angle each month to track changes. The SkinSense app helps with this through its longitudinal scan history and change alert system — if a lesion at the same body location shows a different risk level compared to your last scan, you will be notified. Key changes to watch for: increased size, irregular borders developing, color becoming uneven or darker, mole becoming raised if previously flat, bleeding, itching, or crusting. Any of these changes warrant a prompt dermatologist visit."
+  },
+  {
+    "id": "skincare_routine",
+    "tags": ["skincare", "routine", "morning", "evening", "moisturiser", "cleanser", "basic"],
+    "text": "A basic skincare routine for healthy skin: Morning — gentle cleanser, vitamin C serum (optional, for antioxidant protection), moisturiser, SPF 30+ sunscreen. Evening — gentle cleanser to remove sunscreen and pollution, retinol or retinoid (start 2-3 nights per week to build tolerance), moisturiser. Weekly — exfoliation 1-2 times per week with AHA or BHA. General tips: patch test new products, introduce one new product at a time, be consistent for at least 8 weeks, use lukewarm water (not hot), pat skin dry gently. Consult a dermatologist for a personalised routine if you have specific skin concerns."
+  }
+]
